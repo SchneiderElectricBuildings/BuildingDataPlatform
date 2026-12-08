@@ -37,6 +37,19 @@ What each object controls
 **A consumer with no subscription rule authenticates perfectly and receives nothing.**
 The rule is what selects your data, so until one exists there is nothing to return. This is the first thing to check when a call succeeds but comes back empty.
 
+## API types on the consumer
+
+Each API type is enabled on the consumer separately, by the names below as the portal shows them. A call to an API the consumer is not enabled for is refused with `403 Forbidden` and an empty body, which looks like a permissions problem, so check the enabled types first.
+
+| API type | Gives access to |
+| --- | --- |
+| **Current Value API** | Current values and the building model, over REST (`/api/...`) and GraphQL (`/graphql`) |
+| **Historical API** | Historical values over REST (`HistoricalValues` routes) |
+| **On Demand API** | On-demand reads and writes over REST (`GetOnDemand`, `SetOnDemand`) |
+| **Streaming API** | The consumer's Azure Event Hub, see [Event Hub Message Payload](eventhub-message-payload.md) |
+
+Request only the types your application uses. To have a type enabled, ask your Schneider Electric representative.
+
 ## With or without context
 
 The subscription rule was created either **With Context** or **Without Context**. This is not an API setting, you cannot change it per request, and it applies identically to REST, GraphQL and streaming.
