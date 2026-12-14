@@ -95,7 +95,7 @@ Table – Responses and what they mean
 | **400** with a GraphQL `errors` array | The API answered with a query/model error |
 | **200** with an empty result | Your subscription rule is missing, or filters out everything |
 
-## Project structure
+## Project Structure
 
 | File | Responsibility |
 | --- | --- |
