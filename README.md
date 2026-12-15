@@ -14,6 +14,8 @@ BDP is a cloud platform that stores semantically described building data from Sc
 - **Model semantics**: [Brick Ontology](https://brickschema.org/) (equipment, points) &middot; REC (sites, buildings, levels, rooms) &middot; [QUDT](https://github.com/qudt/qudt-public-repo) (units)
 - **Authenticate**: Bearer token &middot; Event Hub connection string &middot; IoT Hub SAS
 
+![The Postman collection drawing an air handling unit from the Brick model of a building](images/visualizers/air-handling-unit.gif)
+
 ---
 
 ## Documentation
@@ -41,10 +43,10 @@ For the full catalog and quick-start guidance, see
 
 | Scenario | Language | What it helps you validate |
 | --- | --- | --- |
-| Retrieve Auth Token | [Python](examples/retrieve-auth-token-python/) - [Node.js](examples/retrieve-auth-token-nodejs/) - [.NET](examples/retrieve-auth-token-dotnet/) - [Postman](examples/retrieve-auth-token-postman/) | Client credentials from the portal and a self-requested API access token |
-| GraphQL Quickstart | [Python](examples/graphql-quickstart-python/) - [Node.js](examples/graphql-quickstart-nodejs/) - [.NET](examples/graphql-quickstart-dotnet/) - [Postman](examples/graphql-quickstart-postman/) | Token validity and GraphQL schema visibility for your entitlements |
+| Retrieve Auth Token | [Python](examples/retrieve-auth-token-python/) - [Node.js](examples/retrieve-auth-token-nodejs/) - [.NET](examples/retrieve-auth-token-dotnet/) | Client credentials from the portal and a self-requested API access token |
+| GraphQL Quickstart | [Python](examples/graphql-quickstart-python/) - [Node.js](examples/graphql-quickstart-nodejs/) - [.NET](examples/graphql-quickstart-dotnet/) | Token validity and GraphQL schema visibility for your entitlements |
 | Explore REST Operations | [Python](examples/explore-rest-operations-python/) | OpenAPI operation discovery and client scaffolding entry points |
-| REST Quickstart | [Python](examples/rest-quickstart-python/) - [Node.js](examples/rest-quickstart-nodejs/) - [.NET](examples/rest-quickstart-dotnet/) - [Postman](examples/rest-quickstart-postman/) | First authenticated REST call and response handling |
+| REST Quickstart | [Python](examples/rest-quickstart-python/) - [Node.js](examples/rest-quickstart-nodejs/) - [.NET](examples/rest-quickstart-dotnet/) | First authenticated REST call and response handling |
 | Dataset Workflow | [Python](examples/dataset-workflow-python/) | Dataset member discovery, creation, listing, and measurement retrieval |
 | Event Hub Consumer | [Python](examples/eventhub-consumer-python/) | Event Hub connectivity and incoming telemetry flow |
 
@@ -54,6 +56,20 @@ For the full catalog and quick-start guidance, see
 | --- | --- | --- |
 | Point Group Configuration | [Python](examples/point-group-config-python/) | Point-group commissioning file validity before upload |
 | Data Integration Framework (DIF) Telemetry Ingress | [Python](examples/dif-telemetry-python/) | Protocol-conformant telemetry payload submission |
+
+---
+
+## Postman collection
+
+The repository also ships a Postman collection that holds every REST route a consumer reads, GraphQL
+starting points and the errors you will meet, and renders a visual tour of your building from its Brick
+model. See [`postman/`](postman/README.md) and the
+[Using the Postman Collection](docs/using-the-postman-collection.md) guide, and see every visualization in
+the [Visualizer Gallery](docs/visualizer-gallery.md).
+
+| The visual tour | A meeting room in 3D |
+| --- | --- |
+| ![The visual tour, page by page](images/visualizers/visual-tour.gif) | ![The air moving from the fan coil unit of a meeting room](images/visualizers/meeting-room-air.gif) |
 
 ---
 

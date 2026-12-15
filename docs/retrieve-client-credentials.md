@@ -131,6 +131,6 @@ Use **Rotate Secret** in the credential toolbar before the **Expires On** date, 
 - [Retrieve Auth Token (Python)](../examples/retrieve-auth-token-python/README.md)
 - [Retrieve Auth Token (Node.js)](../examples/retrieve-auth-token-nodejs/README.md)
 - [Retrieve Auth Token (.NET)](../examples/retrieve-auth-token-dotnet/README.md)
-- [Retrieve Auth Token (Postman)](../examples/retrieve-auth-token-postman/README.md)
+- [Postman Collection](../postman/README.md)
 - [Setup Credentials](setup-credentials.md)
 - [Troubleshooting](troubleshooting.md)

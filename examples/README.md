@@ -25,17 +25,15 @@ For Data consumers
 | [Retrieve Auth Token (Python)](retrieve-auth-token-python/) | Python | Data consumers | Client credentials from the portal and a self-requested API access token |
 | [Retrieve Auth Token (Node.js)](retrieve-auth-token-nodejs/) | Node.js | Data consumers | Client credentials from the portal and a self-requested API access token |
 | [Retrieve Auth Token (.NET)](retrieve-auth-token-dotnet/) | .NET | Data consumers | Client credentials from the portal and a self-requested API access token |
-| [Retrieve Auth Token (Postman)](retrieve-auth-token-postman/) | API collection | Data consumers | Client credentials from the portal and a self-requested API access token, without writing code |
+| [Postman Collection](../postman/) | API collection | Data consumers | Every REST route and GraphQL starting points without writing code, and a visual tour of your building, in one collection with one environment file per environment |
 | [GraphQL Quickstart (Python)](graphql-quickstart-python/) | Python | Data consumers | Token validity and GraphQL schema visibility for your entitlements |
 | [GraphQL Quickstart (Node.js)](graphql-quickstart-nodejs/) | Node.js | Data consumers | Token validity and GraphQL schema visibility for your entitlements |
 | [GraphQL Quickstart (.NET)](graphql-quickstart-dotnet/) | .NET | Data consumers | Token validity and GraphQL schema visibility for your entitlements |
-| [GraphQL Quickstart (Postman)](graphql-quickstart-postman/) | API collection | Data consumers | Token validity and GraphQL schema visibility without writing code (Postman-compatible collection) |
 | [Explore REST Operations](explore-rest-operations-python/) | Python | Data consumers | OpenAPI operation discovery and client scaffolding entry points |
 | [REST Quickstart (Python)](rest-quickstart-python/) | Python | Data consumers | First authenticated REST call and response handling (Python) |
 | [Dataset Workflow](dataset-workflow-python/) | Python | Data consumers | Dataset member discovery, creation, listing, and measurement retrieval |
 | [REST Quickstart (Node.js)](rest-quickstart-nodejs/) | Node.js | Data consumers | First authenticated REST call and response handling (Node.js) |
 | [REST Quickstart (.NET)](rest-quickstart-dotnet/) | .NET | Data consumers | First authenticated REST call and response handling (.NET) |
-| [REST Quickstart (Postman)](rest-quickstart-postman/) | API collection | Data consumers | First authenticated REST call without writing code (Postman-compatible collection) |
 | --- | --- | --- | --- |
 | [Event Hub Consumer](eventhub-consumer-python/) | Python | Streaming consumers | Event Hub connectivity and incoming telemetry flow |
 | --- | --- | --- | --- |
