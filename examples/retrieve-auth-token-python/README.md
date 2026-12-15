@@ -185,7 +185,7 @@ Table - Responses and what they mean
 | **400** from the token endpoint | `BDP_TENANT_ID`, `BDP_CLIENT_ID`, or `BDP_SCOPES` is wrong, or a value is empty |
 | **401** from the token endpoint | `BDP_CLIENT_SECRET` is wrong or expired (check **Expires On**) |
 | **401** from the API | Token acquired for the wrong scope, or expired |
-| **403** from the API | Token valid, but your consumer is not authorized for that data |
+| **403** with an empty body | Token valid, but the Current Value API type is not enabled on your consumer |
 
 The token endpoint response body explains the exact reason in `error_description` (for example `AADSTS700016: Application ... was not found in the directory`).
 
@@ -196,4 +196,4 @@ See [Troubleshooting](../../docs/troubleshooting.md) for more.
 - [REST Quickstart (Python)](../rest-quickstart-python/README.md)
 - [GraphQL Quickstart (Python)](../graphql-quickstart-python/README.md)
 - [Access Model and Permissions](../../docs/access-model-and-permissions.md)
-- [Retrieve Auth Token (Postman)](../retrieve-auth-token-postman/README.md)
+- [Postman Collection](../../postman/README.md)

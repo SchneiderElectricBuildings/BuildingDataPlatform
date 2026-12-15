@@ -20,7 +20,8 @@ Table – What each guide gives you
 | [Setup Credentials](setup-credentials.md) | Secure retrieval, storage, and rotation for API, Event Hub, and IoT Hub credentials | Right after account activation |
 | [Retrieve Client Credentials](retrieve-client-credentials.md) | Portal walkthrough for Tenant ID, Client ID, Client Secret, and Scopes used to request your own API token | Before running a Retrieve Auth Token example |
 | [Setup Credentials for API Clients](setup-credentials-api-clients.md) | Storing an API token in Postman/Insomnia/Bruno-style vault or secret variables | Before running an API collection example |
-| [Importing an API Collection File](importing-api-collections.md) | Generic import steps for Postman Collection Format v2.1 files | Before running any API collection example |
+| [Using the Postman Collection](using-the-postman-collection.md) | Importing the collection and its environments, and running it | Before running the collection |
+| [Visualizer Gallery](visualizer-gallery.md) | What each page of the visual tour draws, with images and animations | Before the tour, to see what to expect |
 | [Consuming Data](consuming-data.md) | Decision path for REST, GraphQL, and streaming, plus entry points to examples and specs | When your app reads data from BDP |
 | [Event Hub Message Payload](eventhub-message-payload.md) | Message structure, field groups, and design trade-offs for telemetry consumers | When building a streaming consumer or optimizing payload size |
 | [Providing Data](providing-data.md) | DIF onboarding, point-group commissioning flow, and semantic modeling requirements | When your app sends data into BDP |
